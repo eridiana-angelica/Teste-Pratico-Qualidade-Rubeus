@@ -5,6 +5,14 @@ Este repositório contém os testes automatizados desenvolvidos com Cypress para
 - Certificação
 - Site
 
+## Cobertura de testes
+
+| Página | Cenários Automatizados | Bugs Identificados |
+|------|------|------|
+| Certificação | 16 | 6 |
+| Site | 36 | 9 |
+| **Total** | **52** | **15** |
+
 ## Tecnologias utilizadas
 
 - JavaScript
